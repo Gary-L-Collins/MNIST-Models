@@ -1,0 +1,4 @@
+out_dir: "output/"
+model_params: 
+    output_size: 10
+    sizes: [64, 64, 64]

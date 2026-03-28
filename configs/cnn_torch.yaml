@@ -1,0 +1,6 @@
+out_dir: "output/"
+model: "cnn"
+model_params: 
+    output_size: 10
+    sizes: [[1, 4, 2], [4, 4, 2]]
+    mlp_sizes: [64]

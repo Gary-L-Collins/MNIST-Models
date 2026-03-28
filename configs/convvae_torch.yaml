@@ -1,0 +1,9 @@
+out_dir: "output_vae/"
+model_params: 
+    encoder_sizes: [[1, 16, 3, 2, 1], [16, 32, 3, 2, 1]]
+    latent_space_size: 32
+    final_activation: "sigmoid"
+loss_type: "bce"
+beta: 0.1
+epochs: 201
+checkpoint: 20
